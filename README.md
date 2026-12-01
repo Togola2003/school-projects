@@ -2,6 +2,8 @@
 
 > Des projets plus courts, menés en cours, qui couvrent la CAO, la simulation, l'embarqué et le logiciel.
 
+**Fiches détaillées sur mon portfolio :** [robot désinfecteur](https://togola-portfolio.vercel.app/fr/projects/robot-desinfecteur) · [TIRA](https://togola-portfolio.vercel.app/fr/projects/tira-thermographie-infrarouge-active) · [parking intelligent](https://togola-portfolio.vercel.app/fr/projects/parking-intelligent)
+
 | Projet | Année | Domaine | Outils |
 |---|---|---|---|
 | [Robot mobile de désinfection des sols](#robot-mobile-de-désinfection-des-sols) | 2025 | robotique, embarqué, CAO | Arduino (C++), FreeCAD, ANSYS Workbench |
